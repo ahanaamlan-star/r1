@@ -1,0 +1,758 @@
+{
+  "A0": {
+    "baseline": "A0",
+    "n_seeds": 30,
+    "mttd_s": {
+      "n": 30,
+      "mean": 1.5,
+      "std": 0.0,
+      "median": 1.5,
+      "ci95_low": 1.5,
+      "ci95_high": 1.5
+    },
+    "mttr_s": {
+      "n": 30,
+      "mean": 7.5,
+      "std": 0.0,
+      "median": 7.5,
+      "ci95_low": 7.5,
+      "ci95_high": 7.5
+    },
+    "availability_pct": {
+      "n": 30,
+      "mean": 83.3333,
+      "std": 0.0,
+      "median": 83.3333,
+      "ci95_low": 83.3333,
+      "ci95_high": 83.3333
+    },
+    "data_loss_events": {
+      "n": 30,
+      "mean": 864.0,
+      "std": 0.0,
+      "median": 864.0,
+      "ci95_low": 864.0,
+      "ci95_high": 864.0
+    },
+    "data_loss_rate": {
+      "n": 30,
+      "mean": 0.96,
+      "std": 0.0,
+      "median": 0.96,
+      "ci95_low": 0.96,
+      "ci95_high": 0.96
+    },
+    "replay_success_rate": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "trust_precision": {
+      "n": 0,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "trust_recall": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "trust_f1": {
+      "n": 0,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "false_quarantine_rate": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "ckpt_avg_capture_ms": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "ckpt_storage_mb_per_hr": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "avg_trust_latency_ms": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    }
+  },
+  "A1": {
+    "baseline": "A1",
+    "n_seeds": 30,
+    "mttd_s": {
+      "n": 30,
+      "mean": 1.5,
+      "std": 0.0,
+      "median": 1.5,
+      "ci95_low": 1.5,
+      "ci95_high": 1.5
+    },
+    "mttr_s": {
+      "n": 30,
+      "mean": 7.500143,
+      "std": 6.8e-05,
+      "median": 7.5001,
+      "ci95_low": 7.500118,
+      "ci95_high": 7.500169
+    },
+    "availability_pct": {
+      "n": 30,
+      "mean": 83.333023,
+      "std": 0.000143,
+      "median": 83.333,
+      "ci95_low": 83.33297,
+      "ci95_high": 83.333077
+    },
+    "data_loss_events": {
+      "n": 30,
+      "mean": 437.0,
+      "std": 0.0,
+      "median": 437.0,
+      "ci95_low": 437.0,
+      "ci95_high": 437.0
+    },
+    "data_loss_rate": {
+      "n": 30,
+      "mean": 0.485556,
+      "std": 0.0,
+      "median": 0.485556,
+      "ci95_low": 0.485556,
+      "ci95_high": 0.485556
+    },
+    "replay_success_rate": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "trust_precision": {
+      "n": 0,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "trust_recall": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "trust_f1": {
+      "n": 0,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "false_quarantine_rate": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "ckpt_avg_capture_ms": {
+      "n": 30,
+      "mean": 0.21413,
+      "std": 0.052291,
+      "median": 0.20425,
+      "ci95_low": 0.194606,
+      "ci95_high": 0.233654
+    },
+    "ckpt_storage_mb_per_hr": {
+      "n": 30,
+      "mean": 0.110703,
+      "std": 0.000152,
+      "median": 0.1108,
+      "ci95_low": 0.110647,
+      "ci95_high": 0.11076
+    },
+    "avg_trust_latency_ms": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    }
+  },
+  "A2": {
+    "baseline": "A2",
+    "n_seeds": 30,
+    "mttd_s": {
+      "n": 30,
+      "mean": 1.5,
+      "std": 0.0,
+      "median": 1.5,
+      "ci95_low": 1.5,
+      "ci95_high": 1.5
+    },
+    "mttr_s": {
+      "n": 30,
+      "mean": 7.515437,
+      "std": 0.000644,
+      "median": 7.51535,
+      "ci95_low": 7.515196,
+      "ci95_high": 7.515677
+    },
+    "availability_pct": {
+      "n": 30,
+      "mean": 83.29903,
+      "std": 0.001423,
+      "median": 83.2993,
+      "ci95_low": 83.298499,
+      "ci95_high": 83.299561
+    },
+    "data_loss_events": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "data_loss_rate": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "replay_success_rate": {
+      "n": 30,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "trust_precision": {
+      "n": 0,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "trust_recall": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "trust_f1": {
+      "n": 0,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "false_quarantine_rate": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "ckpt_avg_capture_ms": {
+      "n": 30,
+      "mean": 0.293063,
+      "std": 0.025598,
+      "median": 0.2835,
+      "ci95_low": 0.283506,
+      "ci95_high": 0.302621
+    },
+    "ckpt_storage_mb_per_hr": {
+      "n": 30,
+      "mean": 1.785533,
+      "std": 0.000225,
+      "median": 1.7855,
+      "ci95_low": 1.785449,
+      "ci95_high": 1.785617
+    },
+    "avg_trust_latency_ms": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    }
+  },
+  "A3": {
+    "baseline": "A3",
+    "n_seeds": 30,
+    "mttd_s": {
+      "n": 30,
+      "mean": 1.5,
+      "std": 0.0,
+      "median": 1.5,
+      "ci95_low": 1.5,
+      "ci95_high": 1.5
+    },
+    "mttr_s": {
+      "n": 30,
+      "mean": 7.555267,
+      "std": 0.008174,
+      "median": 7.5537,
+      "ci95_low": 7.552215,
+      "ci95_high": 7.558318
+    },
+    "availability_pct": {
+      "n": 30,
+      "mean": 83.210523,
+      "std": 0.01815,
+      "median": 83.2141,
+      "ci95_low": 83.203747,
+      "ci95_high": 83.2173
+    },
+    "data_loss_events": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "data_loss_rate": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "replay_success_rate": {
+      "n": 30,
+      "mean": 0.906883,
+      "std": 0.006754,
+      "median": 0.90566,
+      "ci95_low": 0.904361,
+      "ci95_high": 0.909405
+    },
+    "trust_precision": {
+      "n": 30,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "trust_recall": {
+      "n": 30,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "trust_f1": {
+      "n": 30,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "false_quarantine_rate": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "ckpt_avg_capture_ms": {
+      "n": 30,
+      "mean": 0.383557,
+      "std": 0.067818,
+      "median": 0.36065,
+      "ci95_low": 0.358236,
+      "ci95_high": 0.408878
+    },
+    "ckpt_storage_mb_per_hr": {
+      "n": 30,
+      "mean": 1.54339,
+      "std": 0.007238,
+      "median": 1.54045,
+      "ci95_low": 1.540688,
+      "ci95_high": 1.546092
+    },
+    "avg_trust_latency_ms": {
+      "n": 30,
+      "mean": 0.057885,
+      "std": 0.008076,
+      "median": 0.056555,
+      "ci95_low": 0.05487,
+      "ci95_high": 0.0609
+    }
+  },
+  "A4": {
+    "baseline": "A4",
+    "n_seeds": 30,
+    "mttd_s": {
+      "n": 30,
+      "mean": 0.75,
+      "std": 0.0,
+      "median": 0.75,
+      "ci95_low": 0.75,
+      "ci95_high": 0.75
+    },
+    "mttr_s": {
+      "n": 30,
+      "mean": 2.007603,
+      "std": 0.009187,
+      "median": 2.0048,
+      "ci95_low": 2.004173,
+      "ci95_high": 2.011033
+    },
+    "availability_pct": {
+      "n": 30,
+      "mean": 95.538653,
+      "std": 0.02042,
+      "median": 95.54495,
+      "ci95_low": 95.531029,
+      "ci95_high": 95.546277
+    },
+    "data_loss_events": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "data_loss_rate": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "replay_success_rate": {
+      "n": 30,
+      "mean": 0.906883,
+      "std": 0.006754,
+      "median": 0.90566,
+      "ci95_low": 0.904361,
+      "ci95_high": 0.909405
+    },
+    "trust_precision": {
+      "n": 30,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "trust_recall": {
+      "n": 30,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "trust_f1": {
+      "n": 30,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "false_quarantine_rate": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "ckpt_avg_capture_ms": {
+      "n": 30,
+      "mean": 0.389167,
+      "std": 0.057436,
+      "median": 0.3758,
+      "ci95_low": 0.367722,
+      "ci95_high": 0.410611
+    },
+    "ckpt_storage_mb_per_hr": {
+      "n": 30,
+      "mean": 1.54339,
+      "std": 0.007238,
+      "median": 1.54045,
+      "ci95_low": 1.540688,
+      "ci95_high": 1.546092
+    },
+    "avg_trust_latency_ms": {
+      "n": 30,
+      "mean": 0.058462,
+      "std": 0.007936,
+      "median": 0.05836,
+      "ci95_low": 0.055499,
+      "ci95_high": 0.061425
+    }
+  },
+  "A5": {
+    "baseline": "A5",
+    "n_seeds": 30,
+    "mttd_s": {
+      "n": 30,
+      "mean": 0.35,
+      "std": 0.0,
+      "median": 0.35,
+      "ci95_low": 0.35,
+      "ci95_high": 0.35
+    },
+    "mttr_s": {
+      "n": 30,
+      "mean": 1.599537,
+      "std": 0.003446,
+      "median": 1.5985,
+      "ci95_low": 1.59825,
+      "ci95_high": 1.600823
+    },
+    "availability_pct": {
+      "n": 30,
+      "mean": 96.44547,
+      "std": 0.007653,
+      "median": 96.4478,
+      "ci95_low": 96.442613,
+      "ci95_high": 96.448327
+    },
+    "data_loss_events": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "data_loss_rate": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "replay_success_rate": {
+      "n": 30,
+      "mean": 0.906883,
+      "std": 0.006754,
+      "median": 0.90566,
+      "ci95_low": 0.904361,
+      "ci95_high": 0.909405
+    },
+    "trust_precision": {
+      "n": 30,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "trust_recall": {
+      "n": 30,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "trust_f1": {
+      "n": 30,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "false_quarantine_rate": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "ckpt_avg_capture_ms": {
+      "n": 30,
+      "mean": 0.324657,
+      "std": 0.03364,
+      "median": 0.3152,
+      "ci95_low": 0.312097,
+      "ci95_high": 0.337217
+    },
+    "ckpt_storage_mb_per_hr": {
+      "n": 30,
+      "mean": 1.54339,
+      "std": 0.007238,
+      "median": 1.54045,
+      "ci95_low": 1.540688,
+      "ci95_high": 1.546092
+    },
+    "avg_trust_latency_ms": {
+      "n": 30,
+      "mean": 0.051373,
+      "std": 0.004153,
+      "median": 0.050515,
+      "ci95_low": 0.049823,
+      "ci95_high": 0.052923
+    }
+  },
+  "SF_DTM_INSPIRED": {
+    "baseline": "SF_DTM_INSPIRED",
+    "n_seeds": 30,
+    "mttd_s": {
+      "n": 30,
+      "mean": 1.8,
+      "std": 0.0,
+      "median": 1.8,
+      "ci95_low": 1.8,
+      "ci95_high": 1.8
+    },
+    "mttr_s": {
+      "n": 30,
+      "mean": 9.3,
+      "std": 0.0,
+      "median": 9.3,
+      "ci95_low": 9.3,
+      "ci95_high": 9.3
+    },
+    "availability_pct": {
+      "n": 30,
+      "mean": 79.3333,
+      "std": 0.0,
+      "median": 79.3333,
+      "ci95_low": 79.3333,
+      "ci95_high": 79.3333
+    },
+    "data_loss_events": {
+      "n": 30,
+      "mean": 864.0,
+      "std": 0.0,
+      "median": 864.0,
+      "ci95_low": 864.0,
+      "ci95_high": 864.0
+    },
+    "data_loss_rate": {
+      "n": 30,
+      "mean": 0.96,
+      "std": 0.0,
+      "median": 0.96,
+      "ci95_low": 0.96,
+      "ci95_high": 0.96
+    },
+    "replay_success_rate": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "trust_precision": {
+      "n": 0,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "trust_recall": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "trust_f1": {
+      "n": 0,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "false_quarantine_rate": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "ckpt_avg_capture_ms": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "ckpt_storage_mb_per_hr": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "avg_trust_latency_ms": {
+      "n": 30,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    }
+  }
+}

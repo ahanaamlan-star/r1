@@ -1,0 +1,243 @@
+{
+  "checkpoint_interval_sensitivity": [
+    {
+      "checkpoint_interval_s": 10,
+      "rpo_checkpoint_s": {
+        "n": 5,
+        "mean": 10.0,
+        "std": 0.0,
+        "median": 10.0,
+        "ci95_low": 10.0,
+        "ci95_high": 10.0
+      },
+      "ckpt_storage_mb_per_hr": {
+        "n": 5,
+        "mean": 17.17058,
+        "std": 0.032133,
+        "median": 17.1656,
+        "ci95_low": 17.130688,
+        "ci95_high": 17.210472
+      },
+      "mttr_s": {
+        "n": 5,
+        "mean": 1.57772,
+        "std": 0.000642,
+        "median": 1.5777,
+        "ci95_low": 1.576923,
+        "ci95_high": 1.578517
+      }
+    },
+    {
+      "checkpoint_interval_s": 20,
+      "rpo_checkpoint_s": {
+        "n": 5,
+        "mean": 10.0,
+        "std": 0.0,
+        "median": 10.0,
+        "ci95_low": 10.0,
+        "ci95_high": 10.0
+      },
+      "ckpt_storage_mb_per_hr": {
+        "n": 5,
+        "mean": 8.03804,
+        "std": 0.013454,
+        "median": 8.0378,
+        "ci95_low": 8.021338,
+        "ci95_high": 8.054742
+      },
+      "mttr_s": {
+        "n": 5,
+        "mean": 1.58016,
+        "std": 0.004551,
+        "median": 1.5787,
+        "ci95_low": 1.574511,
+        "ci95_high": 1.585809
+      }
+    },
+    {
+      "checkpoint_interval_s": 30,
+      "rpo_checkpoint_s": {
+        "n": 5,
+        "mean": 20.0,
+        "std": 0.0,
+        "median": 20.0,
+        "ci95_low": 20.0,
+        "ci95_high": 20.0
+      },
+      "ckpt_storage_mb_per_hr": {
+        "n": 5,
+        "mean": 5.29078,
+        "std": 0.0082,
+        "median": 5.2865,
+        "ci95_low": 5.280599,
+        "ci95_high": 5.300961
+      },
+      "mttr_s": {
+        "n": 5,
+        "mean": 1.59264,
+        "std": 0.000251,
+        "median": 1.5927,
+        "ci95_low": 1.592328,
+        "ci95_high": 1.592952
+      }
+    },
+    {
+      "checkpoint_interval_s": 60,
+      "rpo_checkpoint_s": {
+        "n": 5,
+        "mean": 50.0,
+        "std": 0.0,
+        "median": 50.0,
+        "ci95_low": 50.0,
+        "ci95_high": 50.0
+      },
+      "ckpt_storage_mb_per_hr": {
+        "n": 5,
+        "mean": 2.43328,
+        "std": 0.00345,
+        "median": 2.4315,
+        "ci95_low": 2.428997,
+        "ci95_high": 2.437563
+      },
+      "mttr_s": {
+        "n": 5,
+        "mean": 1.64088,
+        "std": 0.001843,
+        "median": 1.6397,
+        "ci95_low": 1.638592,
+        "ci95_high": 1.643168
+      }
+    },
+    {
+      "checkpoint_interval_s": 120,
+      "rpo_checkpoint_s": {
+        "n": 5,
+        "mean": 50.0,
+        "std": 0.0,
+        "median": 50.0,
+        "ci95_low": 50.0,
+        "ci95_high": 50.0
+      },
+      "ckpt_storage_mb_per_hr": {
+        "n": 5,
+        "mean": 1.16592,
+        "std": 0.002597,
+        "median": 1.1646,
+        "ci95_low": 1.162695,
+        "ci95_high": 1.169145
+      },
+      "mttr_s": {
+        "n": 5,
+        "mean": 1.64312,
+        "std": 0.003354,
+        "median": 1.6416,
+        "ci95_low": 1.638957,
+        "ci95_high": 1.647283
+      }
+    }
+  ],
+  "device_count_scaling": [
+    {
+      "device_count": 100,
+      "avg_trust_latency_ms": 0.050928,
+      "ckpt_avg_size_bytes": 744.0,
+      "ckpt_avg_capture_ms": 0.1634,
+      "mttr_s": 1.6464,
+      "cpu_process_s": 0.190548
+    },
+    {
+      "device_count": 500,
+      "avg_trust_latency_ms": 0.05487,
+      "ckpt_avg_size_bytes": 744.0,
+      "ckpt_avg_capture_ms": 0.1892,
+      "mttr_s": 2.1404,
+      "cpu_process_s": 1.149823
+    },
+    {
+      "device_count": 1000,
+      "avg_trust_latency_ms": 0.052478,
+      "ckpt_avg_size_bytes": 744.0,
+      "ckpt_avg_capture_ms": 0.2268,
+      "mttr_s": 3.0077,
+      "cpu_process_s": 2.698378
+    }
+  ],
+  "outage_exceeding_retention": {
+    "seed": 100,
+    "baseline": "A5",
+    "scenario": "mixed_adversarial",
+    "num_devices": 20,
+    "checkpoint_interval_s": 30.0,
+    "replay_retention_s": 4.0,
+    "mttd_s": 0.35,
+    "mttr_s": 1.5585,
+    "measured_exec_recovery_ms": 358.664,
+    "availability": 0.965367,
+    "availability_pct": 96.5367,
+    "formula_availability_pct": 96.5367,
+    "availability_discrepancy": null,
+    "generated_events": 900,
+    "persisted_events": 864,
+    "eligible_replay_events": 95,
+    "replayed_events": 0,
+    "duplicate_suppressed": 0,
+    "quarantined_events": 0,
+    "expired_events": 396,
+    "data_loss_events": 396,
+    "data_loss_rate": 0.44,
+    "replay_success_rate": 0.0,
+    "rpo_checkpoint_s": 15.0,
+    "rpo_effective_s": 15.0,
+    "trust_precision": 1.0,
+    "trust_recall": 1.0,
+    "trust_f1": 1.0,
+    "false_quarantine_rate": 0.0,
+    "ckpt_count": 2,
+    "ckpt_avg_size_bytes": 744.5,
+    "ckpt_avg_capture_ms": 0.1891,
+    "ckpt_avg_restore_ms": 0.0905,
+    "ckpt_storage_mb_per_hr": 0.0852,
+    "avg_trust_latency_ms": 0.048158,
+    "cpu_process_s": 0.085395,
+    "final_state": "RECOVERED"
+  },
+  "network_partition": {
+    "seed": 100,
+    "baseline": "A5",
+    "scenario": "mixed_adversarial",
+    "num_devices": 20,
+    "checkpoint_interval_s": 30.0,
+    "replay_retention_s": 120.0,
+    "mttd_s": 0.35,
+    "mttr_s": 1.5799,
+    "measured_exec_recovery_ms": 380.117,
+    "availability": 0.96489,
+    "availability_pct": 96.489,
+    "formula_availability_pct": 96.489,
+    "availability_discrepancy": null,
+    "generated_events": 900,
+    "persisted_events": 750,
+    "eligible_replay_events": 352,
+    "replayed_events": 306,
+    "duplicate_suppressed": 0,
+    "quarantined_events": 19,
+    "expired_events": 0,
+    "data_loss_events": 120,
+    "data_loss_rate": 0.133333,
+    "replay_success_rate": 0.869318,
+    "rpo_checkpoint_s": 18.0,
+    "rpo_effective_s": 0.0,
+    "trust_precision": 1.0,
+    "trust_recall": 1.0,
+    "trust_f1": 1.0,
+    "false_quarantine_rate": 0.0,
+    "ckpt_count": 2,
+    "ckpt_avg_size_bytes": 9839.0,
+    "ckpt_avg_capture_ms": 0.2636,
+    "ckpt_avg_restore_ms": 0.0775,
+    "ckpt_storage_mb_per_hr": 1.126,
+    "avg_trust_latency_ms": 0.047658,
+    "cpu_process_s": 0.10425,
+    "final_state": "RECOVERED"
+  }
+}

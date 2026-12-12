@@ -1,0 +1,42 @@
+{
+  "test_window_count": 200,
+  "lstm_train_epochs": 12,
+  "lstm_final_train_loss": 0.00168,
+  "lstm_train_cpu_s": 0.6374,
+  "threshold": {
+    "tp": 100,
+    "fp": 0,
+    "tn": 100,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0,
+    "avg_inference_latency_ms": 0.001685,
+    "avg_detection_delay_s": 0.5,
+    "false_alarms": 0,
+    "cpu_seconds": 0.000806,
+    "peak_traced_memory_kb": 9.58,
+    "energy_joules": 0.010075,
+    "energy_method": "cpu_model_estimate",
+    "energy_note": "Modelled CPU-time estimate (NOT measured watts): (TDP 15.0W - idle 2.5W) * cpu_seconds."
+  },
+  "lstm": {
+    "tp": 100,
+    "fp": 0,
+    "tn": 100,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0,
+    "avg_inference_latency_ms": 0.247832,
+    "avg_detection_delay_s": 1.5,
+    "false_alarms": 0,
+    "cpu_seconds": 0.050851,
+    "peak_traced_memory_kb": 24.59,
+    "energy_joules": 0.6356375,
+    "energy_method": "cpu_model_estimate",
+    "energy_note": "Modelled CPU-time estimate (NOT measured watts): (TDP 15.0W - idle 2.5W) * cpu_seconds."
+  }
+}

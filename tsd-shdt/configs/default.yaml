@@ -1,0 +1,41 @@
+experiment_name: tsd_shdt_default_study
+seeds: 30
+start_seed: 100
+num_devices: 20
+steps: 45
+step_interval_s: 1.0
+scenario: mixed_adversarial
+compromised_fraction: 0.25
+checkpoint_interval_s: 30.0
+replay_retention_s: 120.0
+failure_step: 22
+outage_duration_s: 6.0
+baselines:
+  - A0
+  - A1
+  - A2
+  - A3
+  - A4
+  - A5
+  - SF_DTM_INSPIRED
+trust_config:
+  high_threshold: 0.70
+  low_threshold: 0.40
+  thresholds_calibrated: false
+  alpha: 0.60
+  decay_lambda: 0.05
+  history_window: 20
+  omega_direct: 0.50
+  omega_indirect: 0.25
+  omega_context: 0.25
+  robust_aggregation: trimmed_mean
+  max_recommender_share: 0.35
+sensitivity:
+  checkpoint_intervals_s: [10, 20, 30, 60, 120]
+  device_counts: [100, 500, 1000]
+  trust_thresholds:
+    - [0.65, 0.35]
+    - [0.70, 0.40]
+    - [0.75, 0.45]
+  replay_retentions_s: [15, 30, 60, 120]
+  neighbourhood_degrees: [2, 4, 8]

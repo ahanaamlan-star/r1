@@ -1,0 +1,100 @@
+services:
+  mqtt-broker:
+    image: eclipse-mosquitto:2.0
+    container_name: tsd-mqtt-broker
+    restart: unless-stopped
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto/config/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - mosquitto_data:/mosquitto/data
+      - mosquitto_log:/mosquitto/log
+    healthcheck:
+      test: ["CMD-SHELL", "mosquitto_pub -h localhost -t tsd/healthcheck -m ok || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  dt-worker:
+    build:
+      context: .
+      dockerfile: worker/Dockerfile
+    container_name: tsd-dt-worker
+    restart: unless-stopped
+    environment:
+      - WORKER_ID=tsd-dt-worker
+      - WORKER_PORT=8001
+    ports:
+      - "8001:8001"
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8001/health')\""]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: tsd-backend
+    restart: unless-stopped
+    depends_on:
+      mqtt-broker:
+        condition: service_healthy
+      dt-worker:
+        condition: service_healthy
+    environment:
+      - MQTT_HOST=mqtt-broker
+      - MQTT_PORT=1883
+      - WORKER_URL=http://dt-worker:8001
+      - SIMULATOR_URL=http://sensor-simulator:8002
+      - USE_DOCKER_WORKER=true
+      - TSD_DATA_DIR=/data
+      - TSD_RESULTS_DIR=/app/RESULTS
+    ports:
+      - "8000:8000"
+    volumes:
+      - tsd_event_db:/data
+      - tsd_checkpoints:/data/checkpoints
+      - ./RESULTS:/app/RESULTS
+      # SECURITY NOTE: Mounting docker.sock grants host container control.
+      # backend/container_healer.py strictly restricts actions to ALLOWED_CONTAINERS={'tsd-dt-worker'}
+      # and exposes no arbitrary container selection or command execution.
+      - /var/run/docker.sock:/var/run/docker.sock
+
+  sensor-simulator:
+    build:
+      context: .
+      dockerfile: simulator/Dockerfile
+    container_name: tsd-sensor-simulator
+    restart: unless-stopped
+    depends_on:
+      mqtt-broker:
+        condition: service_healthy
+    environment:
+      - MQTT_HOST=mqtt-broker
+      - MQTT_PORT=1883
+      - BACKEND_URL=http://backend:8000
+      - SIM_SEED=42
+      - SIM_DEVICES=12
+      - SIM_SCENARIO=mixed_adversarial
+      - SIM_INTERVAL_S=1.5
+    ports:
+      - "8002:8002"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: tsd-frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "3000:80"
+
+volumes:
+  mosquitto_data:
+  mosquitto_log:
+  tsd_event_db:
+  tsd_checkpoints:

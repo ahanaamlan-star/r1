@@ -1,0 +1,10 @@
+{
+  "python_version": "3.9.6 (default, Oct 19 2026, 19:18:13) \n[Clang 21.0.0 (clang-2100.4.1.1)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "criu_support": {
+    "supported": false,
+    "reason": "CRIU_UNSUPPORTED: 'criu' binary not found on host; skipping CRIU baseline."
+  },
+  "generated_at_utc": "2026-12-12T09:01:10Z"
+}

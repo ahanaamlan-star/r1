@@ -1,0 +1,92 @@
+[
+  {
+    "comparison": "A5_vs_A0",
+    "metric": "mttr_s",
+    "paired_t": {
+      "t_stat": -9377.953522,
+      "p_value": 0.0,
+      "cohens_d": -1712.172229
+    },
+    "wilcoxon": {
+      "w_stat": 0,
+      "p_value": 1.82e-06,
+      "rank_biserial": -1.0
+    },
+    "holm_adjusted_p": 1.092e-05
+  },
+  {
+    "comparison": "A5_vs_A1",
+    "metric": "mttr_s",
+    "paired_t": {
+      "t_stat": -9336.405819,
+      "p_value": 0.0,
+      "cohens_d": -1704.586691
+    },
+    "wilcoxon": {
+      "w_stat": 0,
+      "p_value": 1.82e-06,
+      "rank_biserial": -1.0
+    },
+    "holm_adjusted_p": 1.092e-05
+  },
+  {
+    "comparison": "A5_vs_A2",
+    "metric": "mttr_s",
+    "paired_t": {
+      "t_stat": -8872.091053,
+      "p_value": 0.0,
+      "cohens_d": -1619.814801
+    },
+    "wilcoxon": {
+      "w_stat": 0,
+      "p_value": 1.82e-06,
+      "rank_biserial": -1.0
+    },
+    "holm_adjusted_p": 1.092e-05
+  },
+  {
+    "comparison": "A5_vs_A3",
+    "metric": "mttr_s",
+    "paired_t": {
+      "t_stat": -3520.379309,
+      "p_value": 0.0,
+      "cohens_d": -642.730386
+    },
+    "wilcoxon": {
+      "w_stat": 0,
+      "p_value": 1.83e-06,
+      "rank_biserial": -1.0
+    },
+    "holm_adjusted_p": 1.092e-05
+  },
+  {
+    "comparison": "A5_vs_A4",
+    "metric": "mttr_s",
+    "paired_t": {
+      "t_stat": -257.262879,
+      "p_value": 0.0,
+      "cohens_d": -46.969561
+    },
+    "wilcoxon": {
+      "w_stat": 0,
+      "p_value": 1.82e-06,
+      "rank_biserial": -1.0
+    },
+    "holm_adjusted_p": 1.092e-05
+  },
+  {
+    "comparison": "A5_vs_SF_DTM_INSPIRED",
+    "metric": "mttr_s",
+    "paired_t": {
+      "t_stat": -12238.799423,
+      "p_value": 0.0,
+      "cohens_d": -2234.48884
+    },
+    "wilcoxon": {
+      "w_stat": 0,
+      "p_value": 1.82e-06,
+      "rank_biserial": -1.0
+    },
+    "holm_adjusted_p": 1.092e-05
+  }
+]

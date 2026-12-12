@@ -1,0 +1,260 @@
+{
+  "collusion": {
+    "n_seeds": 10,
+    "trust_precision": {
+      "n": 10,
+      "mean": 0.45,
+      "std": 0.158114,
+      "median": 0.5,
+      "ci95_low": 0.3369,
+      "ci95_high": 0.5631
+    },
+    "trust_recall": {
+      "n": 10,
+      "mean": 0.18,
+      "std": 0.063246,
+      "median": 0.2,
+      "ci95_low": 0.13476,
+      "ci95_high": 0.22524
+    },
+    "trust_f1": {
+      "n": 9,
+      "mean": 0.285714,
+      "std": 0.0,
+      "median": 0.285714,
+      "ci95_low": 0.285714,
+      "ci95_high": 0.285714
+    },
+    "false_quarantine_rate": {
+      "n": 10,
+      "mean": 0.08,
+      "std": 0.042164,
+      "median": 0.066667,
+      "ci95_low": 0.04984,
+      "ci95_high": 0.11016
+    },
+    "data_loss_events": {
+      "n": 10,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    }
+  },
+  "bad_mouthing": {
+    "n_seeds": 10,
+    "trust_precision": {
+      "n": 10,
+      "mean": 0.833333,
+      "std": 0.272166,
+      "median": 1.0,
+      "ci95_low": 0.638651,
+      "ci95_high": 1.028015
+    },
+    "trust_recall": {
+      "n": 10,
+      "mean": 0.34,
+      "std": 0.096609,
+      "median": 0.4,
+      "ci95_low": 0.270895,
+      "ci95_high": 0.409105
+    },
+    "trust_f1": {
+      "n": 10,
+      "mean": 0.482143,
+      "std": 0.144092,
+      "median": 0.571429,
+      "ci95_low": 0.379073,
+      "ci95_high": 0.585213
+    },
+    "false_quarantine_rate": {
+      "n": 10,
+      "mean": 0.026667,
+      "std": 0.046614,
+      "median": 0.0,
+      "ci95_low": -0.006676,
+      "ci95_high": 0.06001
+    },
+    "data_loss_events": {
+      "n": 10,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    }
+  },
+  "on_off": {
+    "n_seeds": 10,
+    "trust_precision": {
+      "n": 10,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "trust_recall": {
+      "n": 10,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "trust_f1": {
+      "n": 10,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "false_quarantine_rate": {
+      "n": 10,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "data_loss_events": {
+      "n": 10,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    }
+  },
+  "compromised_high_trust": {
+    "n_seeds": 10,
+    "trust_precision": {
+      "n": 10,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "trust_recall": {
+      "n": 10,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "trust_f1": {
+      "n": 10,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "false_quarantine_rate": {
+      "n": 10,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "data_loss_events": {
+      "n": 10,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    }
+  },
+  "replaying": {
+    "n_seeds": 10,
+    "trust_precision": {
+      "n": 10,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "trust_recall": {
+      "n": 10,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "trust_f1": {
+      "n": 10,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "false_quarantine_rate": {
+      "n": 10,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "data_loss_events": {
+      "n": 10,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    }
+  },
+  "data_poisoning": {
+    "n_seeds": 10,
+    "trust_precision": {
+      "n": 10,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "trust_recall": {
+      "n": 10,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "trust_f1": {
+      "n": 10,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "false_quarantine_rate": {
+      "n": 10,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "data_loss_events": {
+      "n": 10,
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    }
+  }
+}
